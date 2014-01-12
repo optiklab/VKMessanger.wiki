@@ -1,5 +1,3 @@
-Welcome to the VKMessanger wiki!
+Учавствовал в конкурсе ВКонтакте на написание клиента под Windows Phone. 5 недель разработки после full-time работы по вечерам и по выходным конечно давались нелегко, хотя очень и очень интересно! Трудно разрабатывать под платформу, в описании функций которой много ошибок, и некоторые из них вовсе периодически "отваливаются". С другой стороны, Windows Phone как платформа для разработки для меня нова - это было по сути первое моё приложение. "С места и в карьер", как говорится. Никаких "Hello world" и т.п. я не писал. Книжки листал поверхностно по мере появления вопросов. [More](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/win-phone-messenger.html)
 
 ![1](http://ic.pics.livejournal.com/optiklab/18165318/39788/39788_900.png)
-
-[More](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/win-phone-messenger.html)
