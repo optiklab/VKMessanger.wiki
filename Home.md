@@ -5,7 +5,6 @@ In august 2012 I participated in the contest of developing social network messan
 ![3](http://ic.pics.livejournal.com/optiklab/18165318/39788/39788_600.png)
 ![4](http://ic.pics.livejournal.com/optiklab/18165318/40102/40102_900.png)
 ![5](http://ic.pics.livejournal.com/optiklab/18165318/40361/40361_900.png)
-![6](http://ic.pics.livejournal.com/optiklab/18165318/40579/40579_900.png)
 ![7](http://ic.pics.livejournal.com/optiklab/18165318/40922/40922_900.png)
 ![8](http://ic.pics.livejournal.com/optiklab/18165318/41084/41084_900.png)
 ![9](http://ic.pics.livejournal.com/optiklab/18165318/41275/41275_900.png)
